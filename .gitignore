@@ -1,0 +1,12 @@
+# R session and editor state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Generated experiment outputs
+outputs/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
